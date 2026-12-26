@@ -1,6 +1,11 @@
 <p align="center"><img src="assets/logo.svg" width="96" alt="PoolScout logo"></p>
 
-# PoolScout: Solana New-Pool Due Diligence Agent
+# PoolScout
+
+Explainable risk scoring for new Solana pools, powered by CoinGecko onchain data. Read-only: no trading, no signing, no wallet.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Node.js 22+](https://img.shields.io/badge/node-%3E%3D22-green)](#installation)
 
 New Solana pools appear all day, and from our own scans most of them have
 thin liquidity, one-sided buying, or a valuation with no depth under it.
@@ -16,7 +21,7 @@ pool data and helps you decide what deserves a second look.
 
 Built for the Superteam Long Tail track: AI Agents with CoinGecko Data.
 
-## What it checks
+## Features
 
 - Liquidity depth: can you exit without moving the price yourself?
 - Pool age: most new pools die in their first hours.
@@ -29,7 +34,7 @@ Built for the Superteam Long Tail track: AI Agents with CoinGecko Data.
 Every point comes from a named flag, so the report shows its work instead of
 asking you to trust a black box.
 
-## How the score works
+## How it works
 
 The score is a sum of named flags, clamped to 0 to 100. Verdicts:
 **watch** under 35, **caution** from 35 to 59, **avoid** from 60 up.
@@ -66,7 +71,7 @@ works with no key and no network. The live button scans real Solana pools
 through the same code path as `npm run scout`. The JSON behind the page
 (`/api/demo`, `/api/live`) is the same report other agents can consume.
 
-## Quick start
+## Installation and usage
 
 Requires Node.js 22 or newer. Zero dependencies, nothing to install.
 
@@ -166,7 +171,7 @@ fixtures/          synthetic demo data in the exact API shape
 test/              node:test suite for parser and scoring
 ```
 
-## Honest limits
+## Limitations
 
 - This is a triage heuristic, not financial advice and not a safety
   guarantee. A low score means "nothing obviously wrong in these signals",
