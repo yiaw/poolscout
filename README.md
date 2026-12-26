@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" width="96" alt="PoolScout logo"></p>
+
 # PoolScout: Solana New-Pool Due Diligence Agent
 
 New Solana pools appear all day, and from our own scans most of them have
@@ -183,3 +185,7 @@ test/              node:test suite for parser and scoring
   numbers in this README come from actual development runs.
 
 Data: CoinGecko onchain / GeckoTerminal.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
