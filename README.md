@@ -77,6 +77,7 @@ Requires Node.js 22 or newer. Zero dependencies, nothing to install.
 
 ```bash
 npm run demo        # offline demo on bundled fixture data
+# static demo page: open public/demo.html (synthetic data, labeled)
 npm run demo:json   # same demo as JSON, for other agents and tools
 npm run scout       # live scan of new Solana pools (keyless, rate limited)
 npm run web         # web UI at http://localhost:4173
