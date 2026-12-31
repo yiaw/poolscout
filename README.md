@@ -53,8 +53,11 @@ and the bottom is what to skip.
 
 Smaller versions of the same signals add fewer points. Signals that look
 fine are listed too, under "what looks fine", so a calm pool has to earn
-its verdict in the open. The full thresholds live in `src/score.ts` and
-are covered by the test suite.
+its verdict in the open. Degenerate feed data is flagged, never treated
+as calm: real volume against zero reported reserves counts as extreme
+churn, and a missing 24h price change is reported as unchecked instead
+of contained. The full thresholds live in `src/score.ts` and are covered
+by the test suite.
 
 ## Web UI
 
